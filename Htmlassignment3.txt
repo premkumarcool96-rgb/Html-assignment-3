@@ -1,0 +1,32 @@
+--------------------------------html code---------------------------------------------------
+<!DOCTYPE html>
+<html>
+    <head>
+       <title>Style sheet apply inline internal external</title>
+    </head>
+    <body>
+        <link rel="stylesheet" href="assignmentstyle.css">
+       <style>
+        h1{
+            text-align: center;
+        }
+        #head2{
+            font-style: italic;
+        }
+        .para{
+             font-size: xx-large;
+        }
+       </style>
+        <h1>Welcome to my page</h1>
+        <h2 id="head2" style="color: red">This is both <mark>inline and internal</mark> CSS sample</h2>
+        <p class="para">This paragraph is example for internal using <mark>class</mark></p>
+        <button>Clik</button>
+     </body>
+</html>
+
+
+-----------------------------external css code---------------------------------------------
+
+button{
+    background-color: blue;
+}
